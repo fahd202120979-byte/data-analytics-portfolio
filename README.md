@@ -24,6 +24,8 @@ I built an interactive Excel dashboard that tracks sales, profit, order volume, 
 
 Our team cleaned and modeled a retail dataset in Power Query and built a dashboard to compare revenue by region and product, orders by month, and sales by payment method.
 
+**My contribution:** I helped clean the data in Power Query, build the data model, and design the dashboard in Power BI.
+
 **Finding:** Electronics accounted for about 58% of total revenue.
 
 **Recommendation:** Test a targeted promotion for a smaller category and track whether it adds revenue without cutting into Electronics sales.
