@@ -10,7 +10,7 @@ I build dashboards that make sales and customer data easier to understand. My ba
 
 I built an interactive Excel dashboard that tracks sales, profit, order volume, units sold and customer satisfaction. Filters let users explore sales and demand by category, region and customer segment.
 
-![Retail Performance Dashboard](retail.jpg)
+![Retail Performance Dashboard](retail.svg)
 
 [View the original LinkedIn post](https://www.linkedin.com/posts/fahd-mohamed-914262264_dataanalytics-retailanalytics-dataanalyst-activity-7437437185584324608-GDmy)
 
@@ -20,7 +20,7 @@ I built an interactive Excel dashboard that tracks sales, profit, order volume, 
 
 Our team cleaned and modeled a retail dataset in Power Query and built a dashboard to compare revenue by region and product, orders by month, and sales by payment method.
 
-![Store Performance & Sales Insights](power-bi.jpg)
+![Store Performance & Sales Insights](power-bi.svg)
 
 [View the original LinkedIn post](https://www.linkedin.com/posts/fahd-mohamed-914262264_dataanalysis-powerbi-powerquery-activity-7454454307829166080-I5RV)
 
@@ -30,7 +30,7 @@ Our team cleaned and modeled a retail dataset in Power Query and built a dashboa
 
 I cleaned and analyzed the Superstore dataset, then built an interactive Excel dashboard to track sales, profit and average discount. It compares performance by region, category and year.
 
-![Superstore Interactive Dashboard](superstore.jpg)
+![Superstore Interactive Dashboard](superstore.svg)
 
 [View the original LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7442148203900166146/)
 
